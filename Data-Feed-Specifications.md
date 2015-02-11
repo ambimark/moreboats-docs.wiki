@@ -1,6 +1,39 @@
-## Database
+## Data Store
 
 Moreboats uses MongoDB schema-less document database to store information about boats. MongoDB accepts and returns documents in JSON format. 
+
+## Updating Your Listings
+
+To create new or update listings on Moreboats platform use our API endpoints via POST request.
+
+```
+https://data.moreboats.com/feed/v1/json/:token
+```
+
+### New Listings 
+
+The payload of the POST request would be an array of new boats you want to create. In this case all required fields are required to provide.
+
+### Updating existing listings
+
+The payload of the POST request would be an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status of the boat you payload would be as simple as:
+
+```
+[ 
+	{
+		id: 1000,
+		status: 'Sold'
+	},
+	{
+		id: 1001,
+		status: 'Inactive'
+	},
+	... 
+]
+
+```
+
+To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
 
 ## Boat Model
 
@@ -8,6 +41,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 
 ```
 {
+	id: { type: String, required: true },
 	category: { type: String, required: true },
 	type: { type: String, required: true },
 	customType: { type: String },
