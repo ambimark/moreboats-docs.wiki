@@ -35,6 +35,29 @@ The payload of the POST request would be an array of existing boats. In this cas
 
 You can mix new and existing boats in the single request.
 
+### Response
+
+The system will respond to each request with information about each boat. The response format listed below.
+
+```
+[
+	{
+		id: 1000,
+		status: 'OK'
+	},
+	{ 
+		id: 1001,
+		status: 'Error',
+		message: 'Validation exception: missing required field 'make'
+	},
+	{
+		id: 1002,
+		status: 'Warning',
+		message": 'Images are missing'
+	} 
+]
+```
+
 ### Tokens
 
 To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
