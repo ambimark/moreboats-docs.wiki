@@ -83,3 +83,14 @@ The complete structure of the current Boat Model is listed below. The model uses
 	dateReceived: { type: Date }, // date item will be or was received into seller inventory
 	dateModified: { type: Date }  // date item was last modified by seller
 }
+
+### Category Values
+
+```
+Power
+Sail
+Fishing
+Personal Water Craft
+Small Boats
+Commercial
+```
