@@ -106,8 +106,8 @@ The complete structure of the current Boat Model is listed below. The model uses
 	// e.g. Accommodations, Equipment, Galley etc. 
 	sections: [
 		{
-			header: { type: String, required: true },
-			body: { type: String, required: true },
+			header: { type: String },
+			body: { type: String },
 			seq: { type: Number }
 		}
 	],
