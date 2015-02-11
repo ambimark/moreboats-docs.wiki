@@ -60,7 +60,7 @@ The system will respond to each request with information about each boat. The re
 
 ## Updating Your Listings via GET
 
-You can provide JSON data via your own endpoint. Moreboats platform can GET data from your endpoint based on a schedule and update your inventory. JSON format is the same as for the POST request.
+You can provide JSON data via your own endpoint. Moreboats platform will GET data from your endpoint based on a schedule and update your inventory. JSON format is the same as for the POST request.
 
 ## Tokens
 
