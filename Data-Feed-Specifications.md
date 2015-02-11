@@ -87,6 +87,8 @@ The complete structure of the current Boat Model is listed below. The model uses
 
 ### Category Values
 
+Category values are exact match to MATES specs (STAR 5.4.4)
+
 ```
 Power
 Sail
@@ -94,4 +96,130 @@ Fishing
 Personal Water Craft
 Small Boats
 Commercial
+```
+
+### Type Values
+
+Type values are exact match to MATES specs (STAR 5.4.4)
+
+```
+Aft Cabin
+Air Boat
+Aluminum Fish Boats
+Angler
+Antique and Classics
+Barge
+Bass Boats
+Bay Boats
+Beach Catamarans
+Bluewater Fishing
+Bowrider
+Canoe
+Cargo Ship
+Catamaran
+Center Cockpit
+Center Consoles
+Charter
+Combination Carrier
+Commercial Boats
+Container Ship
+Convertible Boats
+Crabber
+Crew
+Cruise Ship
+Cruisers
+Cuddy Cabin
+Cutter
+Daysailers
+Deck Boats
+Deck Saloon
+Dinghies
+Dive Boat
+Dory
+Downeast
+Dragger
+Dredger
+Dual Console
+Duck Boat
+Express Cruiser
+Ferry
+Fire Boat
+Flats Boats
+Floatel
+Floating Dry Dock
+Flybridge
+Folding Boat
+Freshwater Fishing
+Gulet
+High Performance Boats
+House Boats
+Hover Craft
+Hydrofoil
+Hydroplane
+Ice Breaker
+Inflatables
+Jet Boats
+Jon Boats
+Kayak
+Ketch
+Landing Craft
+Life Boat
+Lobster Boat
+Longliner
+Mega Yachts
+Motor Barge
+Motor Yachts
+Motorsailers
+Multi-Hulls
+Narrow Boat
+Other
+Passenger
+Patrol Boat
+Personal Watercraft
+Pilot Boat
+Pilothouse
+Platform Barge
+Pontoon Boats
+Power Catamarans
+Power Cruisers
+Processor
+Racers
+Racers and Cruisers
+Rescue Boat
+Research Ship
+Rigid Cabin Inflatable
+Rigid Dive and Rescue Inflatable
+Rigid Sports Inflatable
+River Cruiser
+Roll Up Inflatable
+Rowing Shell
+Runabouts
+Sailing Barge
+Saltwater Fishing
+Schooner
+Sea Kayak
+Seiner
+Side Console
+Ski and Fish
+Ski and Wakeboard Boats
+Skiff
+Sloop
+Sports Cruiser
+Sports Fishing Boats
+Sternpicker
+Submarine
+Submersible
+Supply Ship
+Tanker
+Tender
+Trawlers
+Trimaran
+Troller
+Tug
+Tuna
+Unspecified
+Utility Boats
+Walkarounds
+Water Taxi
+Yawl
 ```
