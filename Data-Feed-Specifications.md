@@ -16,7 +16,7 @@ The payload of the POST request would be an array of new boats you want to creat
 
 ### Updating existing listings
 
-The payload of the POST request would be an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status of the boat you payload would be as simple as:
+The payload of the POST request would be an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status or a price of the boat you payload would be as simple as:
 
 ```
 [ 
@@ -26,7 +26,7 @@ The payload of the POST request would be an array of existing boats. In this cas
 	},
 	{
 		id: 1001,
-		status: 'Inactive'
+		price: 10000
 	},
 	... 
 ]
@@ -48,7 +48,7 @@ The system will respond to each request with information about each boat. The re
 	{ 
 		id: 1001,
 		status: 'Error',
-		message: 'Validation exception: missing required field "make"'
+		message: 'Validation exception: required field "make" is missing'
 	},
 	{
 		id: 1002,
@@ -58,9 +58,9 @@ The system will respond to each request with information about each boat. The re
 ]
 ```
 
-## Updating existing listings via GET
+## Updating Your Listings via GET
 
-You can provide JSON data via your own endpoint. Moreboats platform can GET data on based on a schedule and update your inventory. JSON format is the same as for the POST request.
+You can provide JSON data via your own endpoint. Moreboats platform can GET data from your endpoint based on a schedule and update your inventory. JSON format is the same as for the POST request.
 
 ## Tokens
 
