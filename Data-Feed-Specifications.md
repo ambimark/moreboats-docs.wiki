@@ -1,8 +1,8 @@
-# Data Store
+## Data Store
 
 Moreboats uses MongoDB schema-less document database to store information about boats. MongoDB accepts and returns documents in JSON format. 
 
-# Updating Your Inventory via POST
+## Updating Your Inventory via POST
 
 To create new or update exiting listings on Moreboats platform use our API endpoints via POST request.
 
@@ -10,11 +10,11 @@ To create new or update exiting listings on Moreboats platform use our API endpo
 https://data.moreboats.com/feed/v1/json/:token
 ```
 
-### Adding New Listings 
+#### Adding New Listings 
 
 The payload of the POST request should include an array of new boats. In this case all required fields must be supplied for each boat.
 
-### Updating Existing Listings
+#### Updating Existing Listings
 
 The payload of the POST request should include an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status or a price of the boat you payload would be as simple as:
 
