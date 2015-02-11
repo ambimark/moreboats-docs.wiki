@@ -33,7 +33,7 @@ The payload of the POST request would be an array of existing boats. In this cas
 
 ```
 
-You can mix new and existing boats in the single request.
+You can mix new and existing boats in the single request. The system will insert new listings and update existing ones.
 
 ### Response
 
