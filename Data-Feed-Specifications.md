@@ -10,11 +10,11 @@ To create new or update exiting listings on Moreboats platform use our API endpo
 https://data.moreboats.com/feed/v1/json/:token
 ```
 
-### 2.1 Adding New Listings 
+### Adding New Listings 
 
 The payload of the POST request should include an array of new boats. In this case all required fields must be supplied for each boat.
 
-### 2.2 Updating Existing Listings
+### Updating Existing Listings
 
 The payload of the POST request should include an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status or a price of the boat you payload would be as simple as:
 
@@ -40,7 +40,7 @@ The payload of the POST request should include an array of existing boats. In th
 
 You can mix new and existing boats in the single request. The system will add new listings and update existing ones.
 
-### 3.0 Response
+### Response
 
 The system will respond to each request. The response will include information about each boat. The format of the response is listed below.
 
@@ -63,15 +63,15 @@ The system will respond to each request. The response will include information a
 ]
 ```
 
-## 4.0 Updating Your Inventory via GET
+# Updating Your Inventory via GET
 
 You can provide JSON data via your own endpoint. Moreboats platform will GET data from your endpoint based on a schedule and update your listings. JSON format is the same as for the POST request.
 
-## 5.0 Tokens
+# Tokens
 
 To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
 
-## 6.0 Boat Model
+# Boat Model
 
 The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields ```category```, ```type```, ```condition```, ```status```, ```engine.type```, ```engine.fuel```. These values also listed below.
 
@@ -155,7 +155,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 }
 ```
 
-### 6.1 Category Values
+### Category Values
 
 Category values are exact match to MATES specs (STAR 5.4.4)
 
@@ -168,7 +168,7 @@ Small Boats
 Commercial
 ```
 
-### 6.2 Type Values
+### Type Values
 
 Type values are exact match to MATES specs (STAR 5.4.4)
 
@@ -293,20 +293,20 @@ Water Taxi
 Yawl
 ```
 
-### 6.3 Condition Values
+### Condition Values
 ```
 New
 Used
 ```
 
-### 6.4 Status Values
+### Status Values
 ```
 Active
 Inactive
 Sold
 ```
 
-### 6.5 Engine Type Values
+### Engine Type Values
 ```
 Inboard
 Inboard/Outboard
@@ -319,7 +319,7 @@ V Drive
 Electric
 ```
 
-### 6.6 Engine Fuel Values
+### Engine Fuel Values
 ```
 diesel
 premium unleaded
