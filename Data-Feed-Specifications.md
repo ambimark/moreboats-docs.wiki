@@ -172,7 +172,6 @@ Motor Yachts
 Motorsailers
 Multi-Hulls
 Narrow Boat
-Other
 Passenger
 Patrol Boat
 Personal Watercraft
@@ -222,4 +221,44 @@ Utility Boats
 Walkarounds
 Water Taxi
 Yawl
+```
+
+### Condition Values
+```
+New
+Used
+```
+
+### Status Values
+```
+Active
+Inactive
+Sold
+```
+
+### Engine Type Values
+```
+Inboard
+Inboard/Outboard
+Jet
+Outboard
+Outboard 2 Stroke
+Outboard 4 Stroke
+Stern Drive
+V Drive
+Electric
+```
+
+### Engine Fuel Values
+```
+diesel
+premium unleaded
+unleaded
+natural gas
+electric
+ethanol
+propane
+hybrid
+liquid propane gas
+dual fuel
 ```
