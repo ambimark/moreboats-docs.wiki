@@ -14,7 +14,7 @@ https://data.moreboats.com/feed/v1/json/:token
 
 The payload of the POST request would be an array of new boats you want to create. In this case all required fields are required to provide.
 
-### Updating existing listings
+### Updating existing listings via POST
 
 The payload of the POST request would be an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status of the boat you payload would be as simple as:
 
@@ -58,7 +58,11 @@ The system will respond to each request with information about each boat. The re
 ]
 ```
 
-### Tokens
+## Updating existing listings via GET
+
+You can provide JSON data via your own endpoint. Moreboats platform can GET data on based on a schedule and update your inventory. JSON format is the same as for the POST request.
+
+## Tokens
 
 To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
 
