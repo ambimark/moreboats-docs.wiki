@@ -63,13 +63,13 @@ The system will respond to each request. The response will include information a
 ]
 ```
 
+#### API Token
+
+To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
+
 ## Updating Your Inventory via GET
 
 You can provide JSON data via your own endpoint. Moreboats platform will GET data from your endpoint based on a schedule and update your listings. JSON format is the same as for the POST request.
-
-## Tokens
-
-To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
 
 ## Boat Model
 
