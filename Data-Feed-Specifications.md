@@ -33,6 +33,10 @@ The payload of the POST request would be an array of existing boats. In this cas
 
 ```
 
+You can mix new and existing boats in the single request.
+
+### Tokens
+
 To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
 
 ## Boat Model
