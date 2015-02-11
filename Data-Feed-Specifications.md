@@ -335,4 +335,4 @@ dual fuel
 
 ## Contact Us
 
-If you having any questions (e.g. any constraints to match values provided above) please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
+If you have any questions (e.g. constraints to match values provided above) please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
