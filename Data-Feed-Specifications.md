@@ -1,22 +1,22 @@
-## Data Store
+## 1.0 Data Store
 
 Moreboats uses MongoDB schema-less document database to store information about boats. MongoDB accepts and returns documents in JSON format. 
 
-## Updating Your Listings via POST
+## 2.0 Updating Your Inventory via POST
 
-To create new or update listings on Moreboats platform use our API endpoints via POST request.
+To create new or update exiting listings on Moreboats platform use our API endpoints via POST request.
 
 ```
 https://data.moreboats.com/feed/v1/json/:token
 ```
 
-### New Listings 
+### 2.1 Adding New Listings 
 
-The payload of the POST request would be an array of new boats you want to create. In this case all required fields are required to provide.
+The payload of the POST request should include an array of new boats. In this case all required fields must be supplied for each boat.
 
-### Updating existing listings
+### 2.2 Updating Existing Listings
 
-The payload of the POST request would be an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status or a price of the boat you payload would be as simple as:
+The payload of the POST request should include an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status or a price of the boat you payload would be as simple as:
 
 ```
 [ 
@@ -28,16 +28,21 @@ The payload of the POST request would be an array of existing boats. In this cas
 		id: 1001,
 		price: 10000
 	},
+	{
+		id: 1002,
+		status: 'Sold',
+		priceSold: 12000
+	},
 	... 
 ]
 
 ```
 
-You can mix new and existing boats in the single request. The system will insert new listings and update existing ones.
+You can mix new and existing boats in the single request. The system will add new listings and update existing ones.
 
-### Response
+### 3.0 Response
 
-The system will respond to each request with information about each boat. The response format listed below.
+The system will respond to each request. The response will include information about each boat. The format of the response is listed below.
 
 ```
 [
@@ -58,15 +63,15 @@ The system will respond to each request with information about each boat. The re
 ]
 ```
 
-## Updating Your Listings via GET
+## 4.0 Updating Your Inventory via GET
 
-You can provide JSON data via your own endpoint. Moreboats platform will GET data from your endpoint based on a schedule and update your inventory. JSON format is the same as for the POST request.
+You can provide JSON data via your own endpoint. Moreboats platform will GET data from your endpoint based on a schedule and update your listings. JSON format is the same as for the POST request.
 
-## Tokens
+## 5.0 Tokens
 
 To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
 
-## Boat Model
+## 6.0 Boat Model
 
 The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields ```category```, ```type```, ```condition```, ```status```, ```engine.type```, ```engine.fuel```. These values also listed below.
 
@@ -150,7 +155,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 }
 ```
 
-### Category Values
+### 6.1 Category Values
 
 Category values are exact match to MATES specs (STAR 5.4.4)
 
@@ -163,7 +168,7 @@ Small Boats
 Commercial
 ```
 
-### Type Values
+### 6.2 Type Values
 
 Type values are exact match to MATES specs (STAR 5.4.4)
 
@@ -288,20 +293,20 @@ Water Taxi
 Yawl
 ```
 
-### Condition Values
+### 6.3 Condition Values
 ```
 New
 Used
 ```
 
-### Status Values
+### 6.4 Status Values
 ```
 Active
 Inactive
 Sold
 ```
 
-### Engine Type Values
+### 6.5 Engine Type Values
 ```
 Inboard
 Inboard/Outboard
@@ -314,7 +319,7 @@ V Drive
 Electric
 ```
 
-### Engine Fuel Values
+### 6.6 Engine Fuel Values
 ```
 diesel
 premium unleaded
