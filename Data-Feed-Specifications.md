@@ -1,8 +1,8 @@
-## 1.0 Data Store
+# Data Store
 
 Moreboats uses MongoDB schema-less document database to store information about boats. MongoDB accepts and returns documents in JSON format. 
 
-## 2.0 Updating Your Inventory via POST
+# Updating Your Inventory via POST
 
 To create new or update exiting listings on Moreboats platform use our API endpoints via POST request.
 
