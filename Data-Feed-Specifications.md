@@ -8,12 +8,6 @@ The complete structure of the current Boat document is enlisted below.
 
 ```
 {
-	_id: { type: Number, required: true },
-	originId: { type: String }, // original dealer boat id.
-
-	userId: { type: Number },
-	dealerId: { type: Number },
-
 	category: { type: String, required: true },
 	type: { type: String, required: true },
 	customType: { type: String },
@@ -42,8 +36,8 @@ The complete structure of the current Boat document is enlisted below.
 	// e.g. Accommodations, Equipment, Galley etc. 
 	sections: [
 		{
-			header: { type: String, trim: true, required: true },
-			body: { type: String, trim: true, required: true },
+			header: { type: String, required: true },
+			body: { type: String, required: true },
 			seq: { type: Number }
 		}
 	],
