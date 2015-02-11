@@ -40,7 +40,7 @@ The payload of the POST request should include an array of existing boats. In th
 
 You can mix new and existing boats in the single request. The system will add new listings and update existing ones.
 
-### Response
+#### Response
 
 The system will respond to each request. The response will include information about each boat. The format of the response is listed below.
 
@@ -63,15 +63,15 @@ The system will respond to each request. The response will include information a
 ]
 ```
 
-# Updating Your Inventory via GET
+## Updating Your Inventory via GET
 
 You can provide JSON data via your own endpoint. Moreboats platform will GET data from your endpoint based on a schedule and update your listings. JSON format is the same as for the POST request.
 
-# Tokens
+## Tokens
 
 To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
 
-# Boat Model
+## Boat Model
 
 The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields ```category```, ```type```, ```condition```, ```status```, ```engine.type```, ```engine.fuel```. These values also listed below.
 
@@ -155,7 +155,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 }
 ```
 
-### Category Values
+#### Category Values
 
 Category values are exact match to MATES specs (STAR 5.4.4)
 
@@ -168,7 +168,7 @@ Small Boats
 Commercial
 ```
 
-### Type Values
+#### Type Values
 
 Type values are exact match to MATES specs (STAR 5.4.4)
 
@@ -293,20 +293,20 @@ Water Taxi
 Yawl
 ```
 
-### Condition Values
+#### Condition Values
 ```
 New
 Used
 ```
 
-### Status Values
+#### Status Values
 ```
 Active
 Inactive
 Sold
 ```
 
-### Engine Type Values
+#### Engine Type Values
 ```
 Inboard
 Inboard/Outboard
@@ -319,7 +319,7 @@ V Drive
 Electric
 ```
 
-### Engine Fuel Values
+#### Engine Fuel Values
 ```
 diesel
 premium unleaded
@@ -332,3 +332,7 @@ hybrid
 liquid propane gas
 dual fuel
 ```
+
+## Contact Us
+
+If you having any questions (e.g. any constraints to match values provided above) please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
