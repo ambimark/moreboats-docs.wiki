@@ -48,12 +48,12 @@ The system will respond to each request with information about each boat. The re
 	{ 
 		id: 1001,
 		status: 'Error',
-		message: 'Validation exception: missing required field 'make'
+		message: 'Validation exception: missing required field "make"'
 	},
 	{
 		id: 1002,
 		status: 'Warning',
-		message": 'Images are missing'
+		message: 'Images are missing'
 	} 
 ]
 ```
