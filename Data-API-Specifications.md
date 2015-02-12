@@ -63,9 +63,11 @@ The system will respond to each request. The response will include information a
 ]
 ```
 
-#### API Token
+#### How To Start
 
-To obtain your API token please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
+In order to start posting to our API you need: 
+1. Obtain your API token by contacting us @ support@moreboats.com 
+2. White list with us your server(s) IP address(es)
 
 ## Updating Your Inventory via GET
 
