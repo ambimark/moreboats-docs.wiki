@@ -1,4 +1,4 @@
-## Welcome to the Moreboats.com documentation site.
+## Welcome to The Moreboats.com Documentation
 
 #### Contents
 
