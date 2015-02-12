@@ -1,8 +1,9 @@
 Copyright (c) 2015 Moreboats.com
 
-Contact us:  
+Contact us:
+(805) 500-6925    
 support@moreboats.com  
-(805) 500-6925  
+
 
 Find us:  
 https://moreboarts.com  
