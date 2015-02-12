@@ -2,4 +2,4 @@
 
 #### Contents
 
-[[Data API Specifications|Data API Specifications]]
+* [[Data API Specifications|Data API Specifications]]
