@@ -160,7 +160,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 
 #### Category Values
 
-Category values are exact match to MATES specs (STAR 5.4.4)
+Category values are very close match to MATES specs (STAR 5.4.4)
 
 ```
 Power
@@ -173,7 +173,7 @@ Commercial
 
 #### Type Values
 
-Type values are exact match to MATES specs (STAR 5.4.4)
+Type values are very close match to MATES specs (STAR 5.4.4)
 
 ```
 Aft Cabin
@@ -289,7 +289,6 @@ Trimaran
 Troller
 Tug
 Tuna
-Unspecified
 Utility Boats
 Walkarounds
 Water Taxi
