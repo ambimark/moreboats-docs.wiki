@@ -1,1 +1,1 @@
-Welcome to the moreboats-docs wiki!
+Welcome to the Moreboats.com documentation site.
