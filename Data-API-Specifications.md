@@ -87,7 +87,7 @@ year
 loa  
 ```
 
-##### Model
+#### Model
 
 The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields ```category```, ```type```, ```condition```, ```status```, ```engine.type```, ```engine.fuel```. These values also listed below.
 
