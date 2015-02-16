@@ -1,6 +1,6 @@
-## Data Store
+## Format
 
-Moreboats uses MongoDB schema-less document database to store information about boats. MongoDB accepts and returns documents in JSON format. 
+Moreboats data API accepts and returns data in JSON format. 
 
 ## Updating Your Inventory via POST
 
