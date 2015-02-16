@@ -186,7 +186,7 @@ Commercial
 
 #### Type Values
 
-Type values are very close match to MATES specs (STAR 5.4.4)
+Type values are exact match to MATES specs (STAR 5.4.4)
 
 ```
 Aft Cabin
