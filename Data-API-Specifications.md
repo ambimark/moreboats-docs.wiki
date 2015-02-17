@@ -85,6 +85,8 @@ type
 make  
 year  
 loa  
+address.city  
+address.country  || address.countryAbbr  
 ```
 
 #### Model
