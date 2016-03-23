@@ -2,7 +2,7 @@
 
 In order to start using Moreboats data API you'll need API token. Contact us @ support@moreboats.com to obtain one.
 
-## Format
+## Specs
 
 Moreboats data API accepts and returns data in JSON format. Read more about JSON API specification [here](http://jsonapi.org/format/).
 
