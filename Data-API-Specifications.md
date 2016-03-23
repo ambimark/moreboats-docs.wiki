@@ -8,15 +8,11 @@ Moreboats data API accepts and returns data in `JSON` format. Read more about `J
 
 ## Endpoint
 
-To create new or update exiting listings on Moreboats platform use our API endpoints via POST request.
-
 ```
 https://data.moreboats.com/api/v1/:client-token
 ```
 
-
-
-#### Adding New Listings 
+## Adding New Listings 
 
 The payload of the POST request should include an array of new boats. In this case all required fields must be supplied for each boat (see all required fields in the boat model below).
 
