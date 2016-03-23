@@ -10,6 +10,13 @@ Clients MUST send all JSON API data in request documents with the header `Conten
 
 Server will send all JSON API data in response documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
 
+A client document MUST contain the following top-level member: 
+- `data:` the document's "primary data"
+
+A server response document will contain at least one of the following top-level members:
+- `data:` the document's "primary data"
+- `errors:` an array of error objects
+
 ## Endpoint
 
 ```
