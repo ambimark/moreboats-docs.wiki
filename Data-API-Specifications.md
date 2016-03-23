@@ -1,6 +1,6 @@
 ## Format
 
-Moreboats data API accepts and returns data in `JSON` format. Read more about JSON API specification [here](http://jsonapi.org/format/).
+Moreboats data API accepts and returns data in `JSON` format. Read more about `JSON` API specification [here](http://jsonapi.org/format/).
 
 ## Updating Your Inventory via POST
 
