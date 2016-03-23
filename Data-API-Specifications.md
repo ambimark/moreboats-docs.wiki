@@ -1,14 +1,20 @@
+## How To Start
+
+In order to start using Moreboats data API you'll need API token. Contact us @ support@moreboats.com to obtain one.
+
 ## Format
 
 Moreboats data API accepts and returns data in `JSON` format. Read more about `JSON` API specification [here](http://jsonapi.org/format/).
 
-## Updating Your Inventory via POST
+## Endpoint
 
 To create new or update exiting listings on Moreboats platform use our API endpoints via POST request.
 
 ```
 https://data.moreboats.com/api/v1/:client-token
 ```
+
+
 
 #### Adding New Listings 
 
@@ -62,13 +68,6 @@ The system will respond to each request. The response will include information a
 	} 
 ]
 ```
-
-#### How To Start
-
-In order to start posting to our API you need:
- 
-1. Obtain your API token by contacting us @ support@moreboats.com 
-2. Send us your server IP address or multiple IPs you will be using to work with endpoint
 
 ## Updating Your Inventory via GET
 
