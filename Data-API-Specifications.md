@@ -33,6 +33,8 @@ Pagination links will appear in the `links` top level object that corresponds to
 - `prev:` the previous page of data
 - `next:` the next page of data
 
+Keys either will be omitted or have a null value to indicate that a particular link is unavailable.
+
 ## Endpoint
 
 ```
