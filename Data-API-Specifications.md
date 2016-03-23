@@ -4,12 +4,15 @@ In order to start using Moreboats data API you'll need API token. Contact us @ s
 
 ## Specs
 
+### Format
 Moreboats data API accepts and returns data in JSON format. Read more about JSON API specification [here](http://jsonapi.org/format/).
 
+### Headers
 Clients MUST send all JSON API data in request documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
 
 Server will send all JSON API data in response documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
 
+### Document structure
 A client document MUST contain the following top-level member: 
 - `data:` the document's "primary data"
 
