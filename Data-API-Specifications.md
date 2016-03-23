@@ -13,7 +13,7 @@ Server will send all JSON API data in response documents with the header `Conten
 A client document MUST contain the following top-level member: 
 - `data:` the document's "primary data"
 
-A server response document will contain at least one of the following top-level members:
+A server response document will contain one of the following top-level members:
 - `data:` the document's "primary data"
 - `errors:` an array of error objects
 
