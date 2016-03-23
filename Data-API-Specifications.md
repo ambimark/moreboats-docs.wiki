@@ -17,6 +17,9 @@ A server response document will contain one of the following top-level members:
 - `data:` the document's "primary data"
 - `errors:` an array of error objects
 
+A server response document may contain links top level member:
+- `links:` a links object related to the primary data.
+
 ## Endpoint
 
 ```
