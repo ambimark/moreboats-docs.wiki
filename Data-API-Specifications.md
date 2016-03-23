@@ -43,9 +43,12 @@ https://data.moreboats.com/api/v1/:client-token
 
 ## Adding New Listings 
 
-To add new listing client MUST issue a POST request. The body of the request should include array of new boats in JSON format, all [required](#required-fields) fields MUST be provided for each boat.
+To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format, all [required](#required-fields) fields MUST be provided for each boat.
 
 ```
+data: [
+
+]
 ```
 
 #### Updating Existing Listings
