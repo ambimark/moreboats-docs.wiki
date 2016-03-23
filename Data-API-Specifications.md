@@ -8,6 +8,8 @@ Moreboats data API accepts and returns data in JSON format. Read more about JSON
 
 Clients MUST send all JSON API data in request documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
 
+Server will send all JSON API data in response documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
+
 ## Endpoint
 
 ```
