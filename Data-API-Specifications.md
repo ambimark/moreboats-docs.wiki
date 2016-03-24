@@ -186,8 +186,12 @@ The complete structure of the current Boat Model is listed below. The model uses
 	loa: { type: Number, required: true },
 	loaFeet: { type: String }, // for full text search
 	beam: { type: Number },
+	maxDraft: { type: Number },
 	passengers: { type: Number },
-	description: { type: String, trim: true },
+	description: { type: String },
+
+	hullColor: { type: String },
+	hullMaterial: { type: String },
 
 	// Sections provide convenient way to describe different boat areas and specifications
 	// e.g. Accommodations, Equipment, Galley etc. 
