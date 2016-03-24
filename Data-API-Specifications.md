@@ -138,7 +138,8 @@ For each request server will provide top level `data` and `error` objects.
          status:200,
          code:'warning',
          detail:'Missing images'
-      }      {  
+      },
+      {  
          id:1005,
          status:200,
          code:'warning',
