@@ -32,6 +32,8 @@ https://data.moreboats.com/api/v1?token=client-token
 
 ## Updating inventory
 
+`Important:` To increase performance and reduce the load on servers we recommend to send requests in chunks of 100 boats at a time. 
+
 ### Adding new listings
 
 ```
