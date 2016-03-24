@@ -103,7 +103,7 @@ For example if you want to update just a status or a price boat object would be 
 
 ### Server response
 
-For each POST or PUT request server will provide a response with at least one top level object `data` and `errors`. 
+For each `POST` or `PUT` request server will provide a response with at least one top level object `data` and `errors`. 
 
 `data` object will be returned as an array of all listings `ids` which has been successfully processed. `errors` object will be returned as an array of errors or warnings. 
 
