@@ -92,7 +92,7 @@ For example if you want to update just a status or a price boat object would be 
 }
 ```
 
-### Response
+### Server response
 
 For each request server will provide at least one top level object `data` and/or `errors`. 
 
