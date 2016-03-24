@@ -49,8 +49,8 @@ A minimum set of [required](#required-fields) fields MUST be provided for each b
 data:[  
    {  
       id:1000,
-      category:'Sail',
-      type:'Power',
+      category:'Power',
+      type:'Cruisers',
       make:'Sea Ray',
       year:2010,
       loaFeet:26,
