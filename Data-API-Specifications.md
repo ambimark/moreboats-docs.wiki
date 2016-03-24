@@ -49,7 +49,7 @@ data:[
       type:'Power',
       make:'Sea Ray',
       year:2010,
-      loa:26,
+      loaFeet:26,
       address:{  
          city:'Miami',
          country:'USA'
@@ -80,12 +80,15 @@ For example if you want to update just a status or a price boat object would be 
       },
       {  
          id:1001,
-         price:10000
+         price:10000,
+         currency: 'USD'
       },
       {  
          id:1002,
          status:'Sold',
-         priceSold:12000
+         priceSold:12000,
+         currencySold: 'USD',
+         dateSold: '2016-03-19T05:54:01Z'
       },
       ...
    ]
