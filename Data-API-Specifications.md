@@ -97,11 +97,11 @@ For example if you want to update just a status or a price boat object would be 
 
 ### Server response
 
-For each request server will provide at least one top level object `data` and/or `errors`. 
+For each POST or PUT request server will provide a response with at least one top level object `data` and `errors`. 
 
 `data` object will be returned as an array of all listings `ids` which has been successfully processed. `errors` object will be returned as an array of errors or warnings. 
 
-#### Response example
+#### Inventory update response example
 
 ```
 {  
@@ -139,10 +139,6 @@ For each request server will provide at least one top level object `data` and/or
 }
 ``` 
 
-## Updating Your Inventory via GET
-
-You can provide JSON data via your own endpoint. Moreboats platform will GET data from your endpoint based on a schedule and update your listings. JSON format is the same as for the POST request.
-
 ## Boat Model
 
 #### Required Fields
@@ -153,14 +149,14 @@ category
 type  
 make  
 year  
-loa  
+loaFeet  
 address.city  
-address.country  || address.countryAbbr  
+address.country  
 ```
 
-#### Model
+#### Complete boat model
 
-The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields ```category```, ```type```, ```condition```, ```status```, ```engine.type```, ```engine.fuel```. These values also listed below.
+The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields `category`, `type`, `condition`, 'status`, `engine.type`, `engine.fuel`. The list of valid values for these fields provided below.
 
 ```
 {
