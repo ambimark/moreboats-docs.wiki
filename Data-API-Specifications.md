@@ -145,7 +145,7 @@ For each POST or PUT request server will provide a response with at least one to
 
 ## Boat Model
 
-#### Required Fields
+#### Required fields
 
 ```
 id  
