@@ -45,9 +45,23 @@ https://data.moreboats.com/api/v1/:client-token
 
 To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format, all [required](#required-fields) fields MUST be provided for each boat.
 
-```
-data: [
+If boat already exists it will be updated.
 
+```
+data:[  
+   {  
+      id:1000,
+      category:'Sail',
+      type:'Power',
+      make:'Sea Ray',
+      year:2010,
+      loa:26,
+      address:{  
+         city:'Miami',
+         country:'USA'
+      }
+   },
+   ...
 ]
 ```
 
