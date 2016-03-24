@@ -162,7 +162,7 @@ address.country
 
 #### Complete boat model
 
-The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields `category`, `type`, `condition`, `status`, `engine.type`, `engine.fuel`. The list of valid values for these fields provided below.
+The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields `category`, `type`, `condition`, `status`, `engine.type`, `engine.fuel`, `hullMaterial`. The list of valid values for these fields provided below.
 
 ```
 {
