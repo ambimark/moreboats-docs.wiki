@@ -25,7 +25,7 @@ A server response document will contain one of the following top-level members:
 ## Endpoint
 
 ```
-https://data.moreboats.com/api/v1/:client-token
+https://data.moreboats.com/api/v1?token=client-token
 ```
 
 ## Updating inventory
@@ -33,7 +33,7 @@ https://data.moreboats.com/api/v1/:client-token
 ### Adding new listings
 
 ```
-POST https://data.moreboats.com/api/v1/:client-token
+POST https://data.moreboats.com/api/v1?token=client-token
 ``` 
 
 To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details above. All [required](#required-fields) fields MUST be provided for each boat.
@@ -62,7 +62,7 @@ data:[
 ### Updating existing listings
 
 ```
-PUT https://data.moreboats.com/api/v1/:client-token
+PUT https://data.moreboats.com/api/v1?token=client-token
 ```
 
 To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details above. The only required field for each boat is `id`.
