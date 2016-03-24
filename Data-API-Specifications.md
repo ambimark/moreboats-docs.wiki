@@ -85,47 +85,68 @@ To update existing listing(s) client MUST issue a `PUT` request. The body of the
 For example if you want to update just a status or a price boat object would be as simple as:
 
 ```
-[ 
-	{
-		id: 1000,
-		status: 'Sold'
-	},
-	{
-		id: 1001,
-		price: 10000
-	},
-	{
-		id: 1002,
-		status: 'Sold',
-		priceSold: 12000
-	},
-	... 
-]
-
+{  
+   data:[  
+      {  
+         id:1000,
+         status:'Inactive'
+      },
+      {  
+         id:1001,
+         price:10000
+      },
+      {  
+         id:1002,
+         status:'Sold',
+         priceSold:12000
+      },
+      ...
+   ]
+}
 ```
 
-#### Response
+### Response
 
-The system will respond to each request. The response will include information about each boat. The format of the response is listed below.
+For each request server will provide top level `data` and `error` objects. 
+
+`Data` object will contain all listings `ids` which has been successfully processed. `Error` object will be returned as an array keyed by errors. 
+
+#### Response example
 
 ```
-[
-	{
-		id: 1000,
-		status: 'OK'
-	},
-	{ 
-		id: 1001,
-		status: 'Error',
-		message: 'Validation exception: required field "make" is missing'
-	},
-	{
-		id: 1002,
-		status: 'Warning',
-		message: 'Images are missing'
-	} 
-]
-```
+{  
+   data:[  
+      {  
+         id:1000
+      },
+      {  
+         id:1001
+      },
+      {  
+         id:1002
+      }
+   ],
+   errors:[  
+      {  
+         id:1003,
+         status:500,
+         code:'error',
+         detail:'Missing required field: loa'
+      },
+      {  
+         id:1004,
+         status:200,
+         code:'warning',
+         detail:'Missing images'
+      }      {  
+         id:1005,
+         status:200,
+         code:'warning',
+         detail:'Images provider in low resolution and not processed, minimum image size is 640x400'
+      }
+   ]
+}
+``` 
 
 ## Updating Your Inventory via GET
 
