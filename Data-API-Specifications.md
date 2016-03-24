@@ -423,6 +423,24 @@ liquid propane gas
 dual fuel
 ```
 
+#### Hull material
+
+```
+Aluminum
+Carbon Fiber
+Cold-Molded
+Composite
+Ferro Cement
+Fiberglass
+Hypalon
+Other
+PVC
+Roplene
+Rubber
+Steel
+Wood
+```
+
 ## Contact Us
 
 If you have any questions (e.g. want a custom solution) please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
