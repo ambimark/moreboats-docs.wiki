@@ -12,7 +12,7 @@ Clients MUST send all JSON API data in request documents with the header `Conten
 
 Server will send all JSON API data in response documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
 
-#### Document structure
+#### JSON document structure
 A client document MUST contain the following top-level member: 
 - `data:` the document's "primary data"
 
@@ -20,12 +20,12 @@ A server response document will contain one of the following top-level members:
 - `data:` the document's "primary data"
 - `errors:` an array of error objects
 
-A server response document may contain links top level member:
+A server response document may contain links top level member which primarily used for pagination links:
 - `links:` a links object related to the primary data.
 
-#### Pagination
+#### Pagination links
 
-Pagination links will appear in the `links` top level object that corresponds to a collection. The following keys will be used for pagination links:
+Pagination links will appear in the `links` top level member that corresponds to a collection. The following keys will be used for pagination links:
 
 - `self:` the current page of data
 - `first:` the first page of data
@@ -43,7 +43,7 @@ https://data.moreboats.com/api/v1/:client-token
 
 ## Adding New Listings 
 
-To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format, all [required](#required-fields) fields MUST be provided for each boat.
+To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details above. All [required](#required-fields) fields MUST be provided for each boat.
 
 If boat already exists it will be updated.
 
@@ -67,7 +67,9 @@ data:[
 
 #### Updating Existing Listings
 
-The payload of the POST request should include an array of existing boats. In this case the only field is required is ```id```. For example if you want to update just a status or a price you payload would be as simple as:
+To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details above. The only required field for each boat is `id`.
+
+For example if you want to update just a status or a price boat object would be as simple as:
 
 ```
 [ 
@@ -88,8 +90,6 @@ The payload of the POST request should include an array of existing boats. In th
 ]
 
 ```
-
-You can mix new and existing boats in the single request. The system will add new listings and update existing ones.
 
 #### Response
 
