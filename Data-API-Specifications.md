@@ -93,9 +93,9 @@ For example if you want to update just a status or a price boat object would be 
 
 ### Response
 
-For each request server will provide top level `data` and `error` objects. 
+For each request server will provide at least one top level object `data` and/or `errors`. 
 
-`Data` object will contain all listings `ids` which has been successfully processed. `Error` object will be returned as an array keyed by errors. 
+`Data` object will be returned as an array of all listings `ids` which has been successfully processed. `Errors` object will be returned as an array of errors or warnings. 
 
 #### Response example
 
