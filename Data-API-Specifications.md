@@ -129,15 +129,15 @@ For each POST or PUT request server will provide a response with at least one to
       },
       {  
          id:1004,
-         status:200,
-         code:'warning',
-         detail:'Missing images'
+         status:500,
+         code:'error',
+         detail:'Incorrect value for field: status. Possible values are "Active", "Inactive", "Sold"'
       },
       {  
          id:1005,
          status:200,
          code:'warning',
-         detail:'Images provider in low resolution and not processed, minimum image size is 640x400'
+         detail:'Missing images'
       }
    ]
 }
