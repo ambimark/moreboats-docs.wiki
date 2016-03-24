@@ -186,7 +186,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 	central: { type: Boolean },
 
 	loa: { type: Number, required: true },
-	loaFeet: { type: String }, // for full text search
+	loaFeet: { type: String },
 	beam: { type: Number },
 	maxDraft: { type: Number },
 	passengers: { type: Number },
