@@ -246,7 +246,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 }
 ```
 
-#### Category Values
+#### Category values
 
 Category values are very close match to MATES specs (STAR 5.4.4)
 
@@ -259,7 +259,7 @@ Small Boats
 Commercial
 ```
 
-#### Type Values
+#### Type values
 
 Type values are exact match to MATES specs (STAR 5.4.4)
 
@@ -383,20 +383,20 @@ Water Taxi
 Yawl
 ```
 
-#### Condition Values
+#### Condition values
 ```
 New
 Used
 ```
 
-#### Status Values
+#### Status values
 ```
 Active
 Inactive
 Sold
 ```
 
-#### Engine Type Values
+#### Engine type values
 ```
 Inboard
 Inboard/Outboard
