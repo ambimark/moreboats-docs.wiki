@@ -4,7 +4,7 @@ support@moreboats.com
 
 
 Find us  
-http://moreboarts.com  
+https://moreboarts.com  
 https://www.facebook.com/moreboats  
 https://twitter.com/moreboats  
 https://plus.google.com/+Moreboats  
