@@ -41,12 +41,19 @@ Keys either will be omitted or have a null value to indicate that a particular l
 https://data.moreboats.com/api/v1/:client-token
 ```
 
-## Adding New Listings 
+## Working with inventory
+
+### Adding new listings
+
+```
+POST https://data.moreboats.com/api/v1/:client-token
+``` 
 
 To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details above. All [required](#required-fields) fields MUST be provided for each boat.
 
-If boat already exists it will be updated.
+`Note:` If boat already exists it will be updated.
 
+#### Example 
 ```
 data:[  
    {  
@@ -65,9 +72,15 @@ data:[
 ]
 ```
 
-#### Updating Existing Listings
+### Updating existing listings
+
+```
+PUT https://data.moreboats.com/api/v1/:client-token
+```
 
 To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details above. The only required field for each boat is `id`.
+
+#### Example
 
 For example if you want to update just a status or a price boat object would be as simple as:
 
