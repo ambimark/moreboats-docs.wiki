@@ -2,38 +2,24 @@
 
 In order to start using Moreboats data API you'll need API token. Contact us @ support@moreboats.com to obtain one.
 
-## Specs
-
-#### Format
+## Format
 Moreboats data API accepts and returns data in JSON format. Our API follow official JSON API specification. You can check full JSON API spec [here](http://jsonapi.org).
 
-#### Headers
+## Headers
 Clients MUST send all JSON API data in request documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
 
 Server will send all JSON API data in response documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
 
-#### JSON document structure
+## JSON document structure
+
+#### Client JSON document structure
 A client document MUST contain the following top-level member: 
 - `data:` the document's "primary data"
 
+#### Server response JSON document structure
 A server response document will contain one of the following top-level members:
 - `data:` the document's "primary data"
 - `errors:` an array of error objects
-
-A server response document may contain links top level member which primarily used for pagination links:
-- `links:` a links object related to the primary data.
-
-#### Pagination links
-
-Pagination links will appear in the `links` top level member that corresponds to a collection. The following keys will be used for pagination links:
-
-- `self:` the current page of data
-- `first:` the first page of data
-- `last:` the last page of data
-- `prev:` the previous page of data
-- `next:` the next page of data
-
-Keys either will be omitted or have a null value to indicate that a particular link is unavailable.
 
 ## Endpoint
 
