@@ -1,4 +1,4 @@
-# Draft Specification
+# Draft Specification v0.0.1
 > Note: this is a draft specification and considered a live document at this point. Please check back frequently for the latest updates. 
 
 ## How To Start
