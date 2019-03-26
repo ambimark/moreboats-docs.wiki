@@ -428,7 +428,7 @@ New
 Used
 ```
 
-#### Status values
+#### salesStatus values
 ```
 Active
 Inactive
