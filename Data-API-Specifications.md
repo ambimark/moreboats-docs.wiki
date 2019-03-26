@@ -166,6 +166,8 @@ year
 loaFeet  
 address.city  
 address.country
+description
+images
 ```
 
 #### Complete boat model
