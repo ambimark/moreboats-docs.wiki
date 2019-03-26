@@ -10,10 +10,17 @@ Also we'll need to whitelist your server IP address in order to access our endpo
 ## Format
 Moreboats data API accepts and returns data in JSON format. Our API follow official JSON API specification. You can check full JSON API spec [here](http://jsonapi.org).
 
-## Headers
-Clients MUST send all JSON API data in request documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
+## API Key
+When you sign up for an account, you are given a secret API key. You authenticate with the Moreboats.com API by providing the secret API key in the request Authorization header.
 
-Server will send all JSON API data in response documents with the header `Content-Type: application/vnd.api+json` without any media type parameters.
+Never share your secret keys. Keep them guarded and secure.
+
+## Headers
+`Authorization: your_secret_api_key`
+
+`Content-Type: application/json`
+
+Server will send all JSON API data in response documents with the header `Content-Type: application/json`
 
 ## JSON document structure
 
@@ -30,7 +37,7 @@ A server response document will contain one of the following top-level members:
 ## Endpoint
 
 ```
-https://data.moreboats.com/api/v1?token=client-token
+https://data.moreboats.com/api/v1/boats
 ```
 
 ## Updating inventory
@@ -39,17 +46,15 @@ https://data.moreboats.com/api/v1?token=client-token
 
 ### Adding new listings
 
-```
-POST https://data.moreboats.com/api/v1?token=client-token
-``` 
+- Request type: `POST`
+- Request URL: `https://data.moreboats.com/api/v1/boats`
+- Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#headers) section
 
 To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details above. 
 
 A minimum set of [required](#required-fields) fields MUST be provided for each boat. We do encourage to provide as much information as possible for each boat and there is no limit on number of pictures you can provide.
 
-> Note: If boat already exists it will be updated.
-
-#### Example 
+#### Payload Example 
 ```
 data:[  
    {  
@@ -70,11 +75,11 @@ data:[
 
 ### Updating existing listings
 
-```
-PUT https://data.moreboats.com/api/v1?token=client-token
-```
+- Request type: `PUT`
+- Request URL: `https://data.moreboats.com/api/v1/boats`
+- Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#headers) section
 
-To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details above. The only required field for each boat is `id`.
+To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details above. 
 
 #### Example
 
