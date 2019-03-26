@@ -165,7 +165,7 @@ make
 year  
 loaFeet  
 address.city  
-address.country  
+address.country
 ```
 
 #### Complete boat model
@@ -174,10 +174,12 @@ The complete structure of the current Boat Model is listed below. The model uses
 
 ```
 {
-	id: { type: String, required: true },
+	id: { type: Number, required: true, index: { unique: true }},
+
+	dealerId: { type: Number },
+
 	category: { type: String, required: true },
 	type: { type: String, required: true },
-	customType: { type: String },
 	make: { type: String, required: true },
 	model: { type: String },
 	year: { type: Number, required: true },
@@ -194,7 +196,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 	central: { type: Boolean },
 
 	loa: { type: Number, required: true },
-	loaFeet: { type: String },
+	loaFeet: { type: String }
 	beam: { type: Number },
 	maxDraft: { type: Number },
 	passengers: { type: Number },
@@ -202,13 +204,12 @@ The complete structure of the current Boat Model is listed below. The model uses
 
 	hullColor: { type: String },
 	hullMaterial: { type: String },
+	hullDesign: { type: String },
 
-	// Sections provide convenient way to describe different boat areas and specifications
-	// e.g. Accommodations, Equipment, Galley etc. 
 	sections: [
 		{
-			header: { type: String },
-			body: { type: String },
+			header: { type: String, required: true },
+			body: { type: String, required: true },
 			seq: { type: Number }
 		}
 	],
@@ -225,11 +226,11 @@ The complete structure of the current Boat Model is listed below. The model uses
 	} ],
 
 	price: { type: Number },
-	currency: { type: String, default: 'USD' },
+	isoCurrency3Char: { type: String, default: 'USD' },
 	hidePrice: { type: Boolean, default: false },
 
 	priceSold: { type: Number },
-	currencySold: { type: String, default: 'USD' },
+	isoCurrency3CharSold: { type: String },
 	dateSold: { type: Date },
 
 	address: {
@@ -251,8 +252,32 @@ The complete structure of the current Boat Model is listed below. The model uses
 		dateModified: { type: Date } 
 	],
 
-	dateReceived: { type: Date }, // date item will be or was received into seller inventory
-	dateModified: { type: Date }  // date item was last modified by seller
+	dateReceived: { type: Date }, // date item will be or was received into seller inventory.
+	dateModified: { type: Date },  // date item was last modified by seller.
+
+	designer: { type: String },
+	saleInUSWaters: { type: Boolean },
+	flag: { type: String },
+	maximumSpeedKnots: { type: Number },
+	cruiseSpeedKnots: { type: Number }, 
+	rangeNMI: { type: Number },
+	grossTonnage: { type: Number },
+	maximumDraft: { type: Number },
+	minimumDraft: { type: Number },
+	cabinCount: { type: Number },
+	sleepCount: { type: Number },
+	singleBerthCount: { type: Number },
+	doubleBerthCount: { type: Number },
+	queenBerthCount: { type: Number },
+	kingBerthCount: { type: Number },
+	headCount: { type: Number },
+	crewCabinCount: { type: Number },
+	crewSleepCount: { type: Number },
+	crewMessCount: { type: Number },
+	fuelTankCapacityGallons: { type: Number },
+	freshWaterCapacityGallons: { type: Number },
+	holdingTankCapacityGallons: { type: Number },
+	stabilizers: { type: Boolean }
 }
 ```
 
