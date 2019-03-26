@@ -134,22 +134,16 @@ For each `POST` or `PUT` request server will provide a response with at least on
    ],
    errors:[  
       {  
-         id:1003,
-         status:500,
-         code:'error',
-         detail:'Missing required field: loa'
+         id: 1003,
+         status: 500,
+         code: 'error',
+         detail: 'Missing required field: loaInches'
       },
       {  
-         id:1004,
-         status:500,
+         id: 1004,
+         status: 500,
          code:'error',
-         detail:'Incorrect value for field: status. Possible values are "Active", "Inactive", "Sold"'
-      },
-      {  
-         id:1005,
-         status:200,
-         code:'warning',
-         detail:'Missing images'
+         detail:'Incorrect value for field: salesStatus'
       }
    ]
 }
