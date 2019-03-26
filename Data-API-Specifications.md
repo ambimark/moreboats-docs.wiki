@@ -91,19 +91,19 @@ For example if you want to update just a status or a price boat object would be 
 {  
    data:[  
       {  
-         id:1000,
-         status:'Inactive'
+         id: 1000,
+         salesStatus: 'Inactive'
       },
       {  
          id:1001,
-         price:10000,
-         currency: 'USD'
+         price: 10000,
+         isoCurrency3Char: 'USD'
       },
       {  
-         id:1002,
-         status:'Sold',
-         priceSold:12000,
-         currencySold: 'USD',
+         id: 1002,
+         salesStatus: 'Sold',
+         priceSold: 12000,
+         isoCurrency3CharSold: 'USD',
          dateSold: '2016-03-19T05:54:01Z'
       },
       ...
