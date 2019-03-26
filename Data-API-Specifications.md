@@ -58,16 +58,18 @@ A minimum set of [required](#required-fields) fields MUST be provided for each b
 ```
 data:[  
    {  
-      id:1000,
-      category:'Power',
-      type:'Cruisers',
-      make:'Sea Ray',
-      year:2010,
-      loaFeet:26,
+      id: 1000,
+      category: 'Power',
+      type: 'Cruisers',
+      make: 'Sea Ray',
+      year: 2010,
+      loaInches: 312,
       address:{  
          city:'Miami',
-         country:'USA'
-      }
+         isoCountry2Char: 'US'
+      },
+      description: 'Boat description',
+      images: [ seq: 1, url: 'https://cdn.com/image.jpg' ]
    },
    ...
 ]
