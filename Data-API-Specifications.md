@@ -165,7 +165,7 @@ make
 year  
 loaFeet  
 address.city  
-address.country
+address.isoCountry2Char
 description
 images
 ```
@@ -178,7 +178,7 @@ The complete structure of the current Boat Model is listed below. The model uses
 {
 	id: { type: Number, required: true, index: { unique: true }},
 
-	dealerId: { type: Number },
+	accountId: { type: Number },
 
 	category: { type: String, required: true },
 	type: { type: String, required: true },
@@ -187,26 +187,22 @@ The complete structure of the current Boat Model is listed below. The model uses
 	year: { type: Number, required: true },
 	condition: { type: String },
 
-	// hull identification number
 	hin: { type: String },
-	stock: { type: String },
-	status: { type: String },
+	stockNumber: { type: String },
+	salesStatus: { type: String },
+	
 	// Indicates if an item is available for co-brokerage (i.e. another broker can attempt to sell the item).
 	co_op: { type: Boolean },
 	// Indicates who has the right to sell the item. An example, A central boat means that the boat-owner has contacted a single broker.
 	// If the boat is non-central, then the boat has been listed with more than one broker.
 	central: { type: Boolean },
 
-	loa: { type: Number, required: true },
-	loaFeet: { type: String }
-	beam: { type: Number },
-	maxDraft: { type: Number },
-	passengers: { type: Number },
-	description: { type: String },
+	beamInches: { type: Number },
+	loaInches: { type: Number, required: true },
+ 	maxDraftInches: { type: Number },	
+	minDraftInches: { type: Number },
 
-	hullColor: { type: String },
-	hullMaterial: { type: String },
-	hullDesign: { type: String },
+	description: { type: String },
 
 	sections: [
 		{
@@ -239,47 +235,51 @@ The complete structure of the current Boat Model is listed below. The model uses
 		street: { type: String },
 		city: { type: String },
 		state: { type: String },
-		stateAbbr: { type: String },
 		zip: { type: String },
-		country: { type: String },
-		countryAbbr: { type: String }
+		isoCountry2Char: { type: String },
 	},
 
 	images: [ 
 		seq: { type: Number },
-		caption: { type: String, trim: true },
+		caption: { type: String },
 		url: { type: String }, 
 		width: { type: Number },
 		height: { type: Number },
 		dateModified: { type: Date } 
 	],
 
-	dateReceived: { type: Date }, // date item will be or was received into seller inventory.
-	dateModified: { type: Date },  // date item was last modified by seller.
+	hullColor: { type: String },
+	hullMaterial: { type: String },
+	hullDesign: { type: String },
+
+	cruiseSpeedKnots: { type: Number },
+	maxSpeedKnots: { type: Number },
+
+	freshWaterTankGallons: { type: Number },
+	fuelTankGallons: { type: Number },
+	holdingTankGallons: { type: Number },
+
+	cabinCount: { type: Number },
+	crewCabinCount: { type: Number },
+	crewMessCount: { type: Number },
+	crewSleepCount: { type: Number },
+	doubleBerthCount: { type: Number },
+	headCount: { type: Number },
+	kingBerthCount: { type: Number },
+	passengersCount: { type: Number },
+	queenBerthCount: { type: Number },
+	singleBerthCount: { type: Number },
+	sleepCount: { type: Number },
 
 	designer: { type: String },
-	saleInUSWaters: { type: Boolean },
 	flag: { type: String },
-	maximumSpeedKnots: { type: Number },
-	cruiseSpeedKnots: { type: Number }, 
-	rangeNMI: { type: Number },
 	grossTonnage: { type: Number },
-	maximumDraft: { type: Number },
-	minimumDraft: { type: Number },
-	cabinCount: { type: Number },
-	sleepCount: { type: Number },
-	singleBerthCount: { type: Number },
-	doubleBerthCount: { type: Number },
-	queenBerthCount: { type: Number },
-	kingBerthCount: { type: Number },
-	headCount: { type: Number },
-	crewCabinCount: { type: Number },
-	crewSleepCount: { type: Number },
-	crewMessCount: { type: Number },
-	fuelTankCapacityGallons: { type: Number },
-	freshWaterCapacityGallons: { type: Number },
-	holdingTankCapacityGallons: { type: Number },
-	stabilizers: { type: Boolean }
+	rangeNmi: { type: Number },
+	saleInUSWaters: { type: Boolean },
+	stabilizers: { type: Boolean },
+
+	dateReceived: { type: Date }, // date item will be or was received into seller inventory.
+	dateModified: { type: Date },  // date item was last modified by seller.
 }
 ```
 
