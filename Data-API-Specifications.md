@@ -165,7 +165,7 @@ category
 type  
 make  
 year  
-loaFeet  
+loaInches  
 address.city  
 address.isoCountry2Char
 description
