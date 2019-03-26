@@ -3,7 +3,7 @@
 
 ## How To Start
 
-In order to start using Moreboats data API you'll need API token. Contact us @ support@moreboats.com to obtain one.
+In order to start using Moreboats data API you'll need a secret API key. Contact us @ support@moreboats.com to obtain one.
 
 Also we'll need to whitelist your server IP address in order to access our endpoint.
 
