@@ -34,10 +34,15 @@ A server response document will contain one of the following top-level members:
 - `errors:` an array of error objects
 - `links:` a links object related to the primary data
 
-## Endpoint
+## Endpoints
 
+### Sandbox
 ```
-https://data.moreboats.com/api/v1/boats
+https://sandbox.feeds.moreboats.com/api/v1/boats
+```
+### Production
+```
+https://feeds.moreboats.com/api/v1/boats
 ```
 
 ## Updating inventory
