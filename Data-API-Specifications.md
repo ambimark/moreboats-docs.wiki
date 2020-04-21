@@ -56,12 +56,12 @@ https://feeds.moreboats.com/api/v1/boats
 ### Adding new listings
 
 - Request type: `POST`
-- Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#endpoints)
+- Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#endpoints) section
 - Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#headers) section
 
-To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details above. 
+To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details in this document. 
 
-A minimum set of [required](#required-fields) fields MUST be provided for each boat. We do encourage to provide as much information as possible for each boat and there is no limit on number of pictures you can provide.
+A minimum set of [required](#required-fields) fields MUST be provided for each boat. We do encourage to provide as much information as possible for each boat.
 
 #### Payload Example 
 ```
@@ -87,14 +87,14 @@ data:[
 ### Updating existing listings
 
 - Request type: `PUT`
-- Request URL: `https://data.moreboats.com/api/v1/boats`
+- Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#endpoints) section
 - Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#headers) section
 
-To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details above. 
+To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details in this document. 
 
 #### Example
 
-For example if you want to update just a status or a price boat object would be as simple as:
+For example if you want to update just a `salesStatus` or a `price` then payload would be as simple as:
 
 ```
 {  
