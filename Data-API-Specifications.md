@@ -56,8 +56,8 @@ https://feeds.moreboats.com/api/v1/boats
 ### Adding new listings
 
 - Request type: `POST`
-- Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#endpoints)
-- Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#headers) section
+- Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#endpoints)
+- Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#headers) section
 
 To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details above. 
 
