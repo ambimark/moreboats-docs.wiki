@@ -7,7 +7,6 @@ Find us
 https://moreboarts.com  
 https://www.facebook.com/moreboats  
 https://twitter.com/moreboats  
-https://plus.google.com/+Moreboats  
 
 ---
-Copyright (c) 2015 Moreboats.com
+Copyright (c) 2020 Moreboats.com
