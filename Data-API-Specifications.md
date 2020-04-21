@@ -16,11 +16,15 @@ When you sign up for an account, you are given an access token. You authenticate
 Never share your secret keys. Keep them guarded and secure.
 
 ## Headers
-`Authorization: Bearer <token>`
+```
+Authorization: Bearer <token>
+Content-Type: application/json
+```
 
-`Content-Type: application/json`
-
-Server will send all JSON API data in response documents with the header `Content-Type: application/json`
+Server will send all JSON API data in response documents with the header 
+```
+Content-Type: application/json
+```
 
 ## JSON document structure
 
@@ -52,7 +56,7 @@ https://feeds.moreboats.com/api/v1/boats
 ### Adding new listings
 
 - Request type: `POST`
-- Request URL: `https://data.moreboats.com/api/v1/boats`
+- Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#endpoints)
 - Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#headers) section
 
 To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details above. 
