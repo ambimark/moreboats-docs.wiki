@@ -158,7 +158,7 @@ For each `POST` or `PUT` request server will provide a response with at least on
 }
 ``` 
 
-## Boat Model
+## Boat Object Schema
 
 #### Required fields
 
@@ -175,9 +175,9 @@ description
 images
 ```
 
-#### Complete boat model
+#### Complete boat object schema
 
-The complete structure of the current Boat Model is listed below. The model uses one of the pre-defined values for fields `category`, `type`, `condition`, `status`, `engine.type`, `engine.fuel`, `hullMaterial`. The list of valid values for these fields provided below.
+The complete structure of the current Boat Object Schema is listed below. The model uses one of the pre-defined values for fields `category`, `type`, `condition`, `status`, `engine.type`, `engine.fuel`, `hullMaterial`. The list of valid values for these fields provided below.
 
 ```
 {
