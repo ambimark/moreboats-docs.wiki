@@ -8,15 +8,15 @@ In order to start using Moreboats data API you'll need to get access token. Cont
 Also we'll need to whitelist your server IP address in order to access our endpoint.
 
 ## Format
-Moreboats data API accepts and returns data in JSON format. Our API follow official JSON API specification. You can check full JSON API spec [here](http://jsonapi.org).
+Moreboats data API accepts and returns data in `JSON` format.
 
-## API Key
-When you sign up for an account, you are given a secret API key. You authenticate with the Moreboats.com API by providing the secret API key in the request Authorization header.
+## API Access Token
+When you sign up for an account, you are given an access token. You authenticate with the Moreboats.com API by providing API access token in the request Authorization header.
 
 Never share your secret keys. Keep them guarded and secure.
 
 ## Headers
-`Authorization: your_secret_api_key`
+`Authorization: Bearer <token>`
 
 `Content-Type: application/json`
 
