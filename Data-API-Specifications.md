@@ -154,22 +154,16 @@ To update boat `status`:
 
 For each `POST` or `PUT` request server will provide a response with at least one top level object `data` and `errors`. 
 
-`data` object will be returned as an array of all listings `ids` which has been successfully processed. `errors` object will be returned as an array of errors or warnings. 
+`data` element will be returned as an array of all listings `ids` which has been successfully processed. `errors` element will be returned as an array of errors or warnings. 
 
 #### Inventory update response example
 
 ```
 {  
-   data:[  
-      {  
-         id:1000
-      },
-      {  
-         id:1001
-      },
-      {  
-         id:1002
-      }
+   data:[ 
+     1000, 
+     1001, 
+     1002 
    ],
    errors:[  
       {  
