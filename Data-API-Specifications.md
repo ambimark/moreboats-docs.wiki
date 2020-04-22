@@ -68,6 +68,7 @@ A minimum set of [required](#required-fields) fields MUST be provided for each b
 data:[  
    {  
       id: 1000,
+      accountId: 123456,
       category: 'Power',
       type: 'Cruisers',
       make: 'Sea Ray',
@@ -101,6 +102,7 @@ To update boat `price`:
    data:[  
       {  
          id:1001,
+         accountId: 123456,
          price: 10000,
          currency: 'USD'
       }
@@ -115,6 +117,7 @@ To update boat `status`:
    data:[ 
       {  
          id: 1002,
+         accountId: 123456,
          status: 'Sold',
          priceSold: 12000,
          currencySold: 'USD',
@@ -222,10 +225,10 @@ The complete structure of the current Boat Object Schema is listed below. The mo
     country: { type: String, required: true },
     state: { type: String },
     street: { type: String },
-    zip: { type: String },
+    zip: { type: String }
   },
 
-  engines: [ {
+  engines: [{
     make: { type: String },
     model: { type: String },
     type: { type: Enum },
@@ -234,24 +237,22 @@ The complete structure of the current Boat Object Schema is listed below. The mo
     year: { type: Number },
     prop: { type: String },
     hp: { type: Number }
-  } ],
-
-  images: [
+  }], 
+      
+  images: [{
     seq: { type: Number },
     caption: { type: String },
     url: { type: String },
     width: { type: Number },
     height: { type: Number },
     dateModified: { type: Date }
-  ],
-
-  sections: [
-    {
-      header: { type: String, required: true },
-      body: { type: String, required: true },
-      seq: { type: Number }
-    }
-  ],
+  }],
+    
+  sections: [{
+    header: { type: String, required: true },
+    body: { type: String, required: true },
+    seq: { type: Number }
+  }],
 
   cabinCount: { type: Number },
   crewCabinCount: { type: Number },
@@ -279,7 +280,6 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   sleepCount: { type: Number },
   stabilizers: { type: Boolean }
 }
-
 ```
 
 #### Enum: `category`
