@@ -471,7 +471,3 @@ Rubber
 Steel
 Wood
 ```
-
-## Contact Us
-
-If you have any questions (e.g. want a custom solution) please contact us @ [support@moreboats.com](mailto:support@moreboats.com)
