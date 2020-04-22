@@ -272,10 +272,7 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   saleInUSWaters: { type: Boolean },
   singleBerthCount: { type: Number },
   sleepCount: { type: Number },
-  stabilizers: { type: Boolean },
-
-  dateReceived: { type: Date }, // date item will be or was received into seller inventory.
-  dateModified: { type: Date }  // date item was last modified by seller.
+  stabilizers: { type: Boolean }
 }
 
 ```
