@@ -151,15 +151,13 @@ For each `POST` or `PUT` request server will provide a response with at least on
    errors:[  
       {  
          id: 1003,
-         status: 500,
-         code: 'error',
-         detail: 'Missing required field: loaInches'
+         code: 400,
+         message: 'Field loaInches is required'
       },
       {  
          id: 1004,
-         status: 500,
-         code:'error',
-         detail:'Incorrect value for field: status'
+         code: 400,
+         message: 'Status field must be one of : ["Active", "Inactive", "Sold"]'
       }
    ]
 }
