@@ -281,7 +281,7 @@ The complete structure of the current Boat Object Schema is listed below. The mo
 
 ```
 
-#### Category values
+#### Enum: `category`
 
 ```
 Power
@@ -292,7 +292,7 @@ Small Boats
 Commercial
 ```
 
-#### Type values
+#### Enum: `type`
 
 ```
 Aft Cabin
@@ -414,20 +414,20 @@ Water Taxi
 Yawl
 ```
 
-#### Condition values
+#### Enum: `condition`
 ```
 New
 Used
 ```
 
-#### Status values
+#### Enum: `status`
 ```
 Active
 Inactive
 Sold
 ```
 
-#### Engine type values
+#### Enum: `engine.type`
 ```
 Inboard
 Inboard/Outboard
@@ -440,7 +440,7 @@ V Drive
 Electric
 ```
 
-#### Engine Fuel Values
+#### Enum: `engine.fuel`
 ```
 diesel
 premium unleaded
@@ -454,7 +454,7 @@ liquid propane gas
 dual fuel
 ```
 
-#### Hull material
+#### Enum: `hullMaterial`
 
 ```
 Aluminum
