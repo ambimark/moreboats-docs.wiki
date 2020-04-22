@@ -247,9 +247,9 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   }],
     
   sections: [{
+    seq: { type: Number },
     header: { type: String, required: true },
-    body: { type: String, required: true },
-    seq: { type: Number }
+    body: { type: String, required: true }
   }],
 
   cabinCount: { type: Number },
