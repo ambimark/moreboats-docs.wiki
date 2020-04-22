@@ -75,7 +75,7 @@ data:[
       loaInches: 312,
       address:{  
          city:'Miami',
-         country: 'US'
+         country: 'USA'
       },
       description: 'Boat description',
       images: [ seq: 1, url: 'https://cdn.com/image.jpg' ]
