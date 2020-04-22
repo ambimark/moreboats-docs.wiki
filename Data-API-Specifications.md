@@ -75,7 +75,7 @@ data:[
       loaInches: 312,
       address:{  
          city:'Miami',
-         isoCountry2Char: 'US'
+         country: 'US'
       },
       description: 'Boat description',
       images: [ seq: 1, url: 'https://cdn.com/image.jpg' ]
@@ -177,7 +177,7 @@ type
 year  
 
 address.city  
-address.isoCountry2Char
+address.country
 
 images
 ```
@@ -219,7 +219,7 @@ The complete structure of the current Boat Object Schema is listed below. The mo
 
   address: {
     city: { type: String, required: true },
-    isoCountry2Char: { type: String, required: true },
+    country: { type: String, required: true },
     state: { type: String },
     street: { type: String },
     zip: { type: String },
