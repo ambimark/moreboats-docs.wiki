@@ -152,7 +152,7 @@ For each `POST` or `PUT` request server will provide a response with at least on
          id: 1004,
          status: 500,
          code:'error',
-         detail:'Incorrect value for field: salesStatus'
+         detail:'Incorrect value for field: status'
       }
    ]
 }
@@ -424,7 +424,7 @@ New
 Used
 ```
 
-#### salesStatus values
+#### Status values
 ```
 Active
 Inactive
