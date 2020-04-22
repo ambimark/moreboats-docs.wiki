@@ -59,9 +59,27 @@ https://feeds.moreboats.com/api/v1/boats
 - Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#endpoints) section
 - Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#headers) section
 
-To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format described in details in this document. 
+To add new listing client MUST issue a `POST` request. The body of the request should include array of new boats in JSON format. 
 
 A minimum set of [required](#required-fields) fields MUST be provided for each boat. We do encourage to provide as much information as possible for each boat.
+
+#### Required fields `POST` request
+
+```
+id  
+accountId
+category  
+description
+loaInches
+make
+type  
+year  
+
+address.city  
+address.country
+
+images[0].url
+```
 
 #### Payload Example 
 ```
@@ -91,7 +109,14 @@ data:[
 - Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#endpoints) section
 - Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#headers) section
 
-To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boat ids with fields to update in JSON format described in details in this document. 
+To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of  fields to update. 
+
+#### Required fields `PUT` request
+
+```
+id  
+accountId
+```
 
 #### Example
 
@@ -164,33 +189,6 @@ For each `POST` or `PUT` request server will provide a response with at least on
 ``` 
 
 ## Boat Object Schema
-
-#### Required fields `POST` request
-
-```
-id  
-accountId
-category  
-description
-loaInches
-make
-type  
-year  
-
-address.city  
-address.country
-
-images[0].url
-```
-
-#### Required fields `PUT` request
-
-```
-id  
-accountId
-```
-
-#### Complete boat object schema
 
 The complete structure of the current Boat Object Schema is listed below. The model uses one of the pre-defined values for fields `category`, `type`, `condition`, `status`, `engine.type`, `engine.fuel`, `hullMaterial`. The list of valid values for these fields provided below.
 
