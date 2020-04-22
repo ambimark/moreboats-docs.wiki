@@ -70,6 +70,7 @@ id
 accountId
 address.city  
 address.country
+address.zip // required for US and CA
 category  
 description
 images[0].url
@@ -86,8 +87,9 @@ data:[
      id: 1000,
      accountId: 123456,
      address:{
-       city:'Miami',
-       country: 'USA'
+       city: 'Miami',
+       country: 'US',
+       zip: '33101'
      },
      category: 'Power',
      description: 'Boat description',
@@ -215,7 +217,7 @@ Boat Object Schema uses one of the pre-defined values for fields `category`, `ty
 
   address: {
     city: { type: String, required: true },
-    country: { type: String, required: true },
+    country: { type: String, required: true, length: 2 },
     state: { type: String },
     street: { type: String },
     zip: { type: String }
