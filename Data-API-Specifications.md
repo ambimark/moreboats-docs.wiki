@@ -63,22 +63,20 @@ To add new listing client MUST issue a `POST` request. The body of the request s
 
 A minimum set of [required](#required-fields) fields MUST be provided for each boat. We do encourage to provide as much information as possible for each boat.
 
-#### Required fields `POST` request
+#### Required fields
 
 ```
 id  
 accountId
+address.city  
+address.country
 category  
 description
+images[0].url
 loaInches
 make
 type  
 year  
-
-address.city  
-address.country
-
-images[0].url
 ```
 
 #### Payload Example 
@@ -111,7 +109,7 @@ data:[
 
 To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of  fields to update. 
 
-#### Required fields `PUT` request
+#### Required fields
 
 ```
 id  
