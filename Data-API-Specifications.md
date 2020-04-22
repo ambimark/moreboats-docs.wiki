@@ -36,7 +36,6 @@ A client document MUST contain the following top-level member:
 A server response document will contain one of the following top-level members:
 - `data:` the document's "primary data"
 - `errors:` an array of error objects
-- `links:` a links object related to the primary data
 
 ## Endpoints
 
