@@ -1,8 +1,8 @@
-Contact Us
+Contact us
 support@moreboats.com  
 
 
-Find Us  
+Find us  
 https://moreboarts.com  
 https://www.facebook.com/moreboats  
 https://twitter.com/moreboats  
