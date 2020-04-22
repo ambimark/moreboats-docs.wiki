@@ -102,7 +102,7 @@ To update boat `price`:
       {  
          id:1001,
          price: 10000,
-         isoCurrency3Char: 'USD'
+         currency: 'USD'
       }
   ]
 }
@@ -117,7 +117,7 @@ To update boat `status`:
          id: 1002,
          status: 'Sold',
          priceSold: 12000,
-         isoCurrency3CharSold: 'USD',
+         currencySold: 'USD',
          dateSold: '2016-03-19T05:54:01Z'
       }   
   ]
@@ -199,11 +199,11 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   year: { type: Number, required: true },
 
   price: { type: Number },
-  isoCurrency3Char: { type: String, default: 'USD' },
+  currency: { type: String, length: 3, default: 'USD' },
   hidePrice: { type: Boolean, default: false },
 
   priceSold: { type: Number },
-  isoCurrency3CharSold: { type: String },
+  currencySold: { type: String, length: 3 },
   dateSold: { type: Date },
 
   beamInches: { type: Number },
