@@ -165,7 +165,7 @@ For each `POST` or `PUT` request server will provide a response with at least on
 
 ## Boat Object Schema
 
-#### Required fields
+#### Required fields `POST` request
 
 ```
 id  
@@ -181,6 +181,13 @@ address.city
 address.country
 
 images[0].url
+```
+
+#### Required fields `PUT` request
+
+```
+id  
+accountId
 ```
 
 #### Complete boat object schema
