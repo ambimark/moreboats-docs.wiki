@@ -187,11 +187,11 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   id: { type: Number, required: true },
 
   accountId: { type: Number, required: true },
-  category: { type: String, required: true },
+  category: { type: Enum, required: true },
   description: { type: String, required: true },
   loaInches: { type: Number, required: true },
   make: { type: String, required: true },
-  type: { type: String, required: true },
+  type: { type: Enum, required: true },
   year: { type: Number, required: true },
 
   price: { type: Number },
@@ -205,17 +205,17 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   beamInches: { type: Number },
   central: { type: Boolean },
   co_op: { type: Boolean },
-  condition: { type: String },
+  condition: { type: Enum },
   hin: { type: String },
   maxDraftInches: { type: Number },
   minDraftInches: { type: Number },
   model: { type: String },
-  salesStatus: { type: String },
+  status: { type: Enum },
   stockNumber: { type: String },
 
   address: {
-    city: { type: String },
-    isoCountry2Char: { type: String },
+    city: { type: String, required: true },
+    isoCountry2Char: { type: String, required: true },
     state: { type: String },
     street: { type: String },
     zip: { type: String },
@@ -224,8 +224,8 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   engines: [ {
     make: { type: String },
     model: { type: String },
-    type: { type: String },
-    fuel: { type: String },
+    type: { type: Enum },
+    fuel: { type: Enum },
     hours: { type: Number },
     year: { type: Number },
     prop: { type: String },
@@ -264,7 +264,7 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   holdingTankGallons: { type: Number },
   hullColor: { type: String },
   hullDesign: { type: String },
-  hullMaterial: { type: String },
+  hullMaterial: { type: Enum },
   kingBerthCount: { type: Number },
   maxSpeedKnots: { type: Number },
   passengersCount: { type: Number },
@@ -273,8 +273,12 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   saleInUSWaters: { type: Boolean },
   singleBerthCount: { type: Number },
   sleepCount: { type: Number },
-  stabilizers: { type: Boolean }
+  stabilizers: { type: Boolean },
+
+  dateReceived: { type: Date }, // date item will be or was received into seller inventory.
+  dateModified: { type: Date }  // date item was last modified by seller.
 }
+
 ```
 
 #### Category values
