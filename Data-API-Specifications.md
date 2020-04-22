@@ -180,7 +180,7 @@ year
 address.city  
 address.country
 
-images
+images[0].url
 ```
 
 #### Complete boat object schema
@@ -238,7 +238,7 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   images: [{
     seq: { type: Number },
     caption: { type: String },
-    url: { type: String },
+    url: { type: String, required: true },
     width: { type: Number },
     height: { type: Number },
     dateModified: { type: Date }
