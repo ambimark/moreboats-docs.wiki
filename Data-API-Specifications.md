@@ -283,8 +283,6 @@ The complete structure of the current Boat Object Schema is listed below. The mo
 
 #### Category values
 
-Category values are very close match to MATES specs (STAR 5.4.4)
-
 ```
 Power
 Sail
@@ -295,8 +293,6 @@ Commercial
 ```
 
 #### Type values
-
-Type values are exact match to MATES specs (STAR 5.4.4)
 
 ```
 Aft Cabin
