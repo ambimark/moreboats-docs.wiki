@@ -94,14 +94,14 @@ To update existing listing(s) client MUST issue a `PUT` request. The body of the
 
 #### Example
 
-For example if you want to update just a `salesStatus` or a `price` then payload would be as simple as:
+For example if you want to update just a `status` or a `price` then payload would be as simple as:
 
 ```
 {  
    data:[  
       {  
          id: 1000,
-         salesStatus: 'Inactive'
+         status: 'Inactive'
       },
       {  
          id:1001,
@@ -110,7 +110,7 @@ For example if you want to update just a `salesStatus` or a `price` then payload
       },
       {  
          id: 1002,
-         salesStatus: 'Sold',
+         status: 'Sold',
          priceSold: 12000,
          isoCurrency3CharSold: 'USD',
          dateSold: '2016-03-19T05:54:01Z'
@@ -164,14 +164,17 @@ For each `POST` or `PUT` request server will provide a response with at least on
 
 ```
 id  
+accountId
 category  
+description
+loaInches
+make
 type  
-make  
 year  
-loaInches  
+
 address.city  
 address.isoCountry2Char
-description
+
 images
 ```
 
