@@ -181,110 +181,99 @@ The complete structure of the current Boat Object Schema is listed below. The mo
 
 ```
 {
-	id: { type: Number, required: true, index: { unique: true }},
+  id: { type: Number, required: true },
 
-	accountId: { type: Number },
+  accountId: { type: Number, required: true },
+  category: { type: String, required: true },
+  description: { type: String, required: true },
+  loaInches: { type: Number, required: true },
+  make: { type: String, required: true },
+  type: { type: String, required: true },
+  year: { type: Number, required: true },
 
-	category: { type: String, required: true },
-	type: { type: String, required: true },
-	make: { type: String, required: true },
-	model: { type: String },
-	year: { type: Number, required: true },
-	condition: { type: String },
+  price: { type: Number },
+  isoCurrency3Char: { type: String, default: 'USD' },
+  hidePrice: { type: Boolean, default: false },
 
-	hin: { type: String },
-	stockNumber: { type: String },
-	salesStatus: { type: String },
-	
-	// Indicates if an item is available for co-brokerage (i.e. another broker can attempt to sell the item).
-	co_op: { type: Boolean },
-	// Indicates who has the right to sell the item. An example, A central boat means that the boat-owner has contacted a single broker.
-	// If the boat is non-central, then the boat has been listed with more than one broker.
-	central: { type: Boolean },
+  priceSold: { type: Number },
+  isoCurrency3CharSold: { type: String },
+  dateSold: { type: Date },
 
-	beamInches: { type: Number },
-	loaInches: { type: Number, required: true },
- 	maxDraftInches: { type: Number },	
-	minDraftInches: { type: Number },
+  beamInches: { type: Number },
+  central: { type: Boolean },
+  co_op: { type: Boolean },
+  condition: { type: String },
+  hin: { type: String },
+  maxDraftInches: { type: Number },
+  minDraftInches: { type: Number },
+  model: { type: String },
+  salesStatus: { type: String },
+  stockNumber: { type: String },
 
-	description: { type: String },
+  address: {
+    city: { type: String },
+    isoCountry2Char: { type: String },
+    state: { type: String },
+    street: { type: String },
+    zip: { type: String },
+  },
 
-	sections: [
-		{
-			header: { type: String, required: true },
-			body: { type: String, required: true },
-			seq: { type: Number }
-		}
-	],
+  engines: [ {
+    make: { type: String },
+    model: { type: String },
+    type: { type: String },
+    fuel: { type: String },
+    hours: { type: Number },
+    year: { type: Number },
+    prop: { type: String },
+    hp: { type: Number }
+  } ],
 
-	engines: [ {
-		make: { type: String },
-		model: { type: String },
-		type: { type: String },
-		fuel: { type: String },
-		hours: { type: Number },
-		year: { type: Number },
-		prop: { type: String },
-		hp: { type: Number }
-	} ],
+  images: [
+    seq: { type: Number },
+    caption: { type: String },
+    url: { type: String },
+    width: { type: Number },
+    height: { type: Number },
+    dateModified: { type: Date }
+  ],
 
-	price: { type: Number },
-	isoCurrency3Char: { type: String, default: 'USD' },
-	hidePrice: { type: Boolean, default: false },
+  sections: [
+    {
+      header: { type: String, required: true },
+      body: { type: String, required: true },
+      seq: { type: Number }
+    }
+  ],
 
-	priceSold: { type: Number },
-	isoCurrency3CharSold: { type: String },
-	dateSold: { type: Date },
+  cabinCount: { type: Number },
+  crewCabinCount: { type: Number },
+  crewMessCount: { type: Number },
+  crewSleepCount: { type: Number },
+  cruiseSpeedKnots: { type: Number },
+  designer: { type: String },
+  doubleBerthCount: { type: Number },
+  flag: { type: String },
+  freshWaterTankGallons: { type: Number },
+  fuelTankGallons: { type: Number },
+  grossTonnage: { type: Number },
+  headCount: { type: Number },
+  holdingTankGallons: { type: Number },
+  hullColor: { type: String },
+  hullDesign: { type: String },
+  hullMaterial: { type: String },
+  kingBerthCount: { type: Number },
+  maxSpeedKnots: { type: Number },
+  passengersCount: { type: Number },
+  queenBerthCount: { type: Number },
+  rangeNmi: { type: Number },
+  saleInUSWaters: { type: Boolean },
+  singleBerthCount: { type: Number },
+  sleepCount: { type: Number },
+  stabilizers: { type: Boolean },
 
-	address: {
-		street: { type: String },
-		city: { type: String },
-		state: { type: String },
-		zip: { type: String },
-		isoCountry2Char: { type: String },
-	},
-
-	images: [ 
-		seq: { type: Number },
-		caption: { type: String },
-		url: { type: String }, 
-		width: { type: Number },
-		height: { type: Number },
-		dateModified: { type: Date } 
-	],
-
-	hullColor: { type: String },
-	hullMaterial: { type: String },
-	hullDesign: { type: String },
-
-	cruiseSpeedKnots: { type: Number },
-	maxSpeedKnots: { type: Number },
-
-	freshWaterTankGallons: { type: Number },
-	fuelTankGallons: { type: Number },
-	holdingTankGallons: { type: Number },
-
-	cabinCount: { type: Number },
-	crewCabinCount: { type: Number },
-	crewMessCount: { type: Number },
-	crewSleepCount: { type: Number },
-	doubleBerthCount: { type: Number },
-	headCount: { type: Number },
-	kingBerthCount: { type: Number },
-	passengersCount: { type: Number },
-	queenBerthCount: { type: Number },
-	singleBerthCount: { type: Number },
-	sleepCount: { type: Number },
-
-	designer: { type: String },
-	flag: { type: String },
-	grossTonnage: { type: Number },
-	rangeNmi: { type: Number },
-	saleInUSWaters: { type: Boolean },
-	stabilizers: { type: Boolean },
-
-	dateReceived: { type: Date }, // date item will be or was received into seller inventory.
-	dateModified: { type: Date },  // date item was last modified by seller.
+  dateReceived: { type: Date }, // date item will be or was received into seller inventory.
+  dateModified: { type: Date }  // date item was last modified by seller.
 }
 ```
 
