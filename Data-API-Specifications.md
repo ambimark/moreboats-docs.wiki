@@ -3,10 +3,11 @@
 
 ## How To Start
 
-In order to start using Moreboats data API you'll need to get access token. Contact us @ support@moreboats.com to obtain one.
-
-Also we'll need to whitelist your server IP address in order to access our endpoint.
-
+In order to start using Moreboats data API you'll need: 
+- API access token (sandbox and production)
+- Whitelist your server IP address in order to access our endpoint
+- `accountId` in our system
+ 
 ## Format
 Moreboats data API accepts and returns data in `JSON` format.
 
