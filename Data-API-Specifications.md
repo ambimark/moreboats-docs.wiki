@@ -82,20 +82,20 @@ year
 #### Payload Example 
 ```
 data:[  
-   {  
-      id: 1000,
-      accountId: 123456,
-      category: 'Power',
-      type: 'Cruisers',
-      make: 'Sea Ray',
-      year: 2010,
-      loaInches: 312,
-      address:{  
-         city:'Miami',
-         country: 'USA'
-      },
-      description: 'Boat description',
-      images: [ seq: 1, url: 'https://cdn.com/image.jpg' ]
+  {  
+     accountId: 123456,
+     address:{
+       city:'Miami',
+       country: 'USA'
+     },
+     category: 'Power',
+     description: 'Boat description',
+     id: 1000,
+     images: [ seq: 1, url: 'https://cdn.com/image.jpg' ]
+     loaInches: 312,
+     make: 'Sea Ray',
+     type: 'Cruisers',
+     year: 2010,
    },
    ...
 ]
