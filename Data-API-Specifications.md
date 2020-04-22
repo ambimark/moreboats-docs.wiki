@@ -14,7 +14,7 @@ Moreboats data API accepts and returns data in `JSON` format.
 ## API Access Token
 When you sign up for an account, you are given an access token. You authenticate with the Moreboats.com API by providing API access token in the request Authorization header.
 
-Never share your secret keys. Keep them guarded and secure.
+Never share your access tokens. Keep them guarded and secure.
 
 ## Headers
 ```
