@@ -216,7 +216,7 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   minDraftInches: { type: Number },
   model: { type: String },
   status: { type: Enum },
-  stockNumber: { type: String },
+  stock: { type: String },
 
   address: {
     city: { type: String, required: true },
@@ -256,27 +256,28 @@ The complete structure of the current Boat Object Schema is listed below. The mo
   crewCabinCount: { type: Number },
   crewMessCount: { type: Number },
   crewSleepCount: { type: Number },
-  cruiseSpeedKnots: { type: Number },
+  cruiseSpeedKnots: { type: Number }, // knots
   designer: { type: String },
   doubleBerthCount: { type: Number },
-  flag: { type: String },
-  freshWaterTankGallons: { type: Number },
-  fuelTankGallons: { type: Number },
+  flag: { type: String },  
+  freshWaterCapacityGallons: { type: Number },  	 
+  fuelTankCapacityGallons: { type: Number },
   grossTonnage: { type: Number },
   headCount: { type: Number },
-  holdingTankGallons: { type: Number },
-  hullColor: { type: String },
-  hullDesign: { type: String },
-  hullMaterial: { type: Enum },
+  holdingTankCapacityGallons: { type: Number },
   kingBerthCount: { type: Number },
-  maxSpeedKnots: { type: Number },
-  passengersCount: { type: Number },
+  maximumDraft: { type: Number },
+  maximumSpeedKnots: { type: Number }, // knots
+  minimumDraft: { type: Number },
   queenBerthCount: { type: Number },
-  rangeNmi: { type: Number },
+  rangeNMI: { type: Number },
   saleInUSWaters: { type: Boolean },
   singleBerthCount: { type: Number },
   sleepCount: { type: Number },
   stabilizers: { type: Boolean }
+
+  dateReceived: { type: Date }, // date item was received into seller inventory
+  dateModified: { type: Date },  // date item was last modified by seller.
 }
 ```
 
