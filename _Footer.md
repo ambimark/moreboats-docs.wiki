@@ -1,9 +1,8 @@
-Contact us  
-(805) 500-6925    
+Contact Us
 support@moreboats.com  
 
 
-Find us  
+Find Us  
 https://moreboarts.com  
 https://www.facebook.com/moreboats  
 https://twitter.com/moreboats  
