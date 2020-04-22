@@ -90,33 +90,37 @@ data:[
 - Request URL: see [Endpoints](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications#endpoints) section
 - Request headers: see [Headers](https://github.com/ambimark/moreboats-docs/wiki/Data-API-Specifications/_edit#headers) section
 
-To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boats in JSON format described in details in this document. 
+To update existing listing(s) client MUST issue a `PUT` request. The body of the request should include array of existing boat ids with fields to update in JSON format described in details in this document. 
 
 #### Example
 
-For example if you want to update just a `status` or a `price` then payload would be as simple as:
+To update boat `price`:
 
 ```
 {  
    data:[  
       {  
-         id: 1000,
-         status: 'Inactive'
-      },
-      {  
          id:1001,
          price: 10000,
          isoCurrency3Char: 'USD'
-      },
+      }
+  ]
+}
+```
+
+To update boat `status`:
+
+```
+{  
+   data:[ 
       {  
          id: 1002,
          status: 'Sold',
          priceSold: 12000,
          isoCurrency3CharSold: 'USD',
          dateSold: '2016-03-19T05:54:01Z'
-      },
-      ...
-   ]
+      }   
+  ]
 }
 ```
 
